@@ -1,0 +1,1611 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JOBS NOW — HACK &amp; HIRE | 06–08 Janvier 2027 · OFEC Casablanca</title>
+  <meta name="description" content="Ne recrutez pas uniquement sur un CV. Découvrez ce que vos futurs talents savent réellement faire. 3 jours de challenges concrets à l'OFEC Casablanca du 6 au 8 janvier 2027. Participation gratuite pour les entreprises." />
+  <meta property="og:title" content="JOBS NOW — HACK & HIRE | Recrutement par l'action" />
+  <meta property="og:description" content="Transformez vos problématiques métier en challenges concrets et observez les meilleurs talents Tech & Digital en action du 6 au 8 janvier 2027 à l'OFEC Casablanca." />
+  <meta property="og:type" content="website" />
+
+  <!-- Polices Google Fonts : Plus Jakarta Sans (titres imposants), Inter (corps) & JetBrains Mono (code / terminal / badges) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Configuration Tailwind personnalisée alignée sur la charte graphique -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            brand: {
+              navy: '#1E2538',
+              navyLight: '#252E44',
+              anthracite: '#141927',
+              offwhite: '#F7F7F5',
+              orange: '#FF8210',
+              orangeBright: '#F97316',
+              slateText: '#94A3B8',
+              darkText: '#0F172A',
+            }
+          },
+          boxShadow: {
+            'cta': '0 10px 30px -5px rgba(255, 130, 16, 0.35)',
+            'cta-hover': '0 16px 36px -4px rgba(249, 115, 22, 0.5)',
+            'terminal': '0 25px 60px -15px rgba(0, 0, 0, 0.65)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Styles complémentaires : grille pointillée (dot-matrix), animations au scroll, micro-interactions -->
+  <style>
+    /* Trame de points subtile issue de l'affiche de référence */
+    .bg-dot-matrix {
+      background-color: #1E2538;
+      background-image: radial-gradient(rgba(148, 163, 184, 0.14) 1.25px, transparent 1.25px);
+      background-size: 24px 24px;
+    }
+
+    .bg-dot-matrix-dark {
+      background-color: #141927;
+      background-image: radial-gradient(rgba(148, 163, 184, 0.11) 1.25px, transparent 1.25px);
+      background-size: 24px 24px;
+    }
+
+    .bg-dot-matrix-light {
+      background-color: #F7F7F5;
+      background-image: radial-gradient(rgba(15, 23, 42, 0.08) 1.25px, transparent 1.25px);
+      background-size: 24px 24px;
+    }
+
+    /* Galerie déroulante horizontale infinie (Retour en images) */
+    @keyframes marquee-scroll {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marquee-scroll 42s linear infinite;
+    }
+
+    .marquee-wrapper:hover .marquee-track,
+    .marquee-wrapper:focus-within .marquee-track {
+      animation-play-state: paused;
+    }
+
+    /* Badge oblique signature // */
+    .badge-slant {
+      transform: skewX(-6deg);
+      display: inline-block;
+    }
+    .badge-slant > span {
+      transform: skewX(6deg);
+      display: inline-block;
+    }
+
+    /* Révélation progressive au scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Curseur clignotant terminal */
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .cursor-blink {
+      animation: blink 1.1s infinite;
+    }
+
+    /* Focus visible accessible */
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid #FF8210;
+      outline-offset: 3px;
+    }
+  </style>
+</head>
+<body class="bg-brand-offwhite text-brand-darkText font-sans antialiased selection:bg-brand-orange selection:text-brand-anthracite">
+
+  <!-- ===================================================================== -->
+  <!-- HEADER STICKY & NAVIGATION                                            -->
+  <!-- ===================================================================== -->
+  <header id="top-header" class="sticky top-0 z-50 bg-brand-navy/95 backdrop-blur-md border-b border-white/10 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-18 py-3.5">
+        <!-- Logo blanc Geeks Institute seul dans la zone de marque -->
+        <a href="#hero" class="flex items-center group" aria-label="Accueil JOBS NOW — HACK & HIRE">
+          <img
+            src="logo blanc.png"
+            alt="Geeks Institute"
+            class="h-8 sm:h-9 w-auto object-contain"
+          />
+        </a>
+
+        <!-- Navigation Desktop -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-300" aria-label="Navigation principale">
+          <a href="#concept" class="hover:text-brand-orange transition-colors">Le Concept</a>
+          <a href="#pourquoi" class="hover:text-brand-orange transition-colors">Avantages</a>
+          <a href="#filieres" class="hover:text-brand-orange transition-colors">Filières</a>
+          <a href="#challenge" class="hover:text-brand-orange transition-colors">Votre Challenge</a>
+          <a href="#programme" class="hover:text-brand-orange transition-colors">Programme</a>
+          <a href="#retour-images" class="hover:text-brand-orange transition-colors">Éditions</a>
+        </nav>
+
+        <!-- Actions Header (CTA Desktop + Bouton Menu Mobile) -->
+        <div class="flex items-center gap-3">
+          <a
+            href="https://platform.startupsquare.co/orgs/lastartupstation/apply/6b050b076d1a4c001b348f89"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-brand-orange hover:bg-brand-orangeBright text-brand-anthracite font-display font-bold text-sm shadow-cta hover:shadow-cta-hover transition-all duration-200 transform hover:-translate-y-0.5"
+          >
+            <span>Proposer mon challenge</span>
+            <span aria-hidden="true">→</span>
+          </a>
+
+          <!-- Bouton Hamburger Mobile -->
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-lg text-slate-200 hover:text-white hover:bg-white/10 transition-colors"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+            aria-label="Ouvrir le menu de navigation"
+          >
+            <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="icon-close" class="hidden w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menu Mobile Déroulant -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-brand-anthracite border-t border-white/10 px-4 pt-3 pb-6 space-y-2">
+      <a href="#concept" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/5 hover:text-brand-orange">Le Concept</a>
+      <a href="#pourquoi" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/5 hover:text-brand-orange">Avantages</a>
+      <a href="#filieres" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/5 hover:text-brand-orange">Filières</a>
+      <a href="#challenge" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/5 hover:text-brand-orange">Votre Challenge</a>
+      <a href="#programme" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/5 hover:text-brand-orange">Programme</a>
+      <a href="#retour-images" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/5 hover:text-brand-orange">Éditions précédentes</a>
+      <a href="#infos" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/5 hover:text-brand-orange">Infos Pratiques</a>
+      <div class="pt-3 border-t border-white/10">
+        <a
+          href="https://platform.startupsquare.co/orgs/lastartupstation/apply/6b050b076d1a4c001b348f89"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center justify-center gap-2 w-full px-5 py-3.5 rounded-full bg-brand-orange hover:bg-brand-orangeBright text-brand-anthracite font-display font-bold text-sm shadow-cta"
+        >
+          <span>Proposer mon challenge →</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================== -->
+    <!-- SECTION 01 — HERO : LE RECRUTEMENT CHANGE DE DIMENSION                -->
+    <!-- ===================================================================== -->
+    <section id="hero" class="relative overflow-hidden bg-dot-matrix text-white pt-10 pb-20 sm:pt-16 sm:pb-28 border-b border-white/10">
+      <!-- Filigrane géométrique </> inspiré de l'affiche de référence -->
+      <svg class="pointer-events-none absolute right-[-4%] top-8 w-[420px] sm:w-[620px] h-auto text-brand-orange/[0.08]" viewBox="0 0 600 500" fill="none" aria-hidden="true">
+        <path d="M210 90L70 250L210 410" stroke="currentColor" stroke-width="18" stroke-linecap="square" />
+        <path d="M390 90L530 250L390 410" stroke="currentColor" stroke-width="18" stroke-linecap="square" />
+        <path d="M335 55L265 445" stroke="currentColor" stroke-width="14" stroke-linecap="square" />
+      </svg>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          
+          <!-- Colonne Gauche : Proposition de valeur immédiate & Conversion -->
+          <div class="lg:col-span-7 space-y-6">
+            <!-- Compte à rebours temps réel jusqu'au 06 janvier 2027 (remplace le logo Geeks dans le Hero) -->
+            <div class="inline-block rounded-2xl bg-brand-anthracite/90 border border-white/15 px-4 py-3 sm:px-5 sm:py-3.5 shadow-lg" aria-label="Compte à rebours avant l'ouverture de JOBS NOW — HACK & HIRE">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="w-2 h-2 rounded-full bg-brand-orange animate-pulse"></span>
+                <span class="font-mono text-[11px] font-semibold tracking-wider uppercase text-slate-300">
+                  OUVERTURE DANS · 06 JANVIER 2027
+                </span>
+              </div>
+              <div class="grid grid-cols-4 gap-2 sm:gap-3 font-mono">
+                <div class="rounded-lg bg-brand-navy border border-white/10 px-2.5 py-1.5 sm:px-3.5 sm:py-2 text-center min-w-[58px] sm:min-w-[68px]">
+                  <span id="cd-days" class="block text-xl sm:text-2xl font-bold text-brand-orange leading-none">00</span>
+                  <span class="block text-[10px] uppercase tracking-wider text-slate-400 mt-1">Jours</span>
+                </div>
+                <div class="rounded-lg bg-brand-navy border border-white/10 px-2.5 py-1.5 sm:px-3.5 sm:py-2 text-center min-w-[58px] sm:min-w-[68px]">
+                  <span id="cd-hours" class="block text-xl sm:text-2xl font-bold text-brand-orange leading-none">00</span>
+                  <span class="block text-[10px] uppercase tracking-wider text-slate-400 mt-1">Heures</span>
+                </div>
+                <div class="rounded-lg bg-brand-navy border border-white/10 px-2.5 py-1.5 sm:px-3.5 sm:py-2 text-center min-w-[58px] sm:min-w-[68px]">
+                  <span id="cd-minutes" class="block text-xl sm:text-2xl font-bold text-brand-orange leading-none">00</span>
+                  <span class="block text-[10px] uppercase tracking-wider text-slate-400 mt-1">Min</span>
+                </div>
+                <div class="rounded-lg bg-brand-navy border border-white/10 px-2.5 py-1.5 sm:px-3.5 sm:py-2 text-center min-w-[58px] sm:min-w-[68px]">
+                  <span id="cd-seconds" class="block text-xl sm:text-2xl font-bold text-brand-orange leading-none">00</span>
+                  <span class="block text-[10px] uppercase tracking-wider text-slate-400 mt-1">Sec</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sur-titre oblique signature -->
+            <div>
+              <span class="badge-slant bg-brand-orange px-3.5 py-1.5 rounded-md shadow-sm">
+                <span class="font-mono font-bold text-xs sm:text-sm tracking-wider uppercase text-brand-anthracite">
+                  // RENCONTRE ENTREPRISES &amp; TECH TALENTS
+                </span>
+              </span>
+            </div>
+
+            <!-- Titre Principal Imposant -->
+            <div class="space-y-1">
+              <h1 class="font-display font-extrabold text-5xl sm:text-6xl lg:text-7xl tracking-tight leading-[1.02] text-white">
+                JOBS NOW
+                <span class="block text-brand-orange mt-1">HACK &amp; HIRE</span>
+              </h1>
+            </div>
+
+            <!-- Headline -->
+            <p class="font-display font-bold text-xl sm:text-2xl lg:text-[26px] text-white/95 leading-snug max-w-2xl">
+              Ne recrutez pas uniquement sur un CV.<br />
+              Découvrez ce que votre futur tech talent sait réellement faire.
+            </p>
+
+            <!-- Texte d'accompagnement -->
+            <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+              3 jours pour soumettre vos défis métier, voir les tech talents à l'œuvre et repérer vos futures recrues sur des réalisations concrètes.
+            </p>
+
+            <!-- Badges d'informations clés -->
+            <div class="flex flex-wrap items-center gap-2.5 sm:gap-3 pt-1">
+              <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-white/[0.06] border border-white/15 font-mono text-xs sm:text-sm font-medium text-white">
+                <span class="w-2 h-2 rounded-full bg-brand-orange"></span>
+                06–08 JANVIER 2027
+              </span>
+              <a
+                href="https://share.google/tlJrqvjDl9OgYqx9i"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-white/[0.06] hover:bg-white/[0.12] border border-white/15 hover:border-brand-orange/60 font-mono text-xs sm:text-sm font-medium text-white transition-colors group"
+                title="Ouvrir l'OFEC Casablanca sur Google Maps"
+              >
+                <span class="w-2 h-2 rounded-full bg-brand-orange"></span>
+                <span>OFEC · CASABLANCA</span>
+                <svg class="w-3.5 h-3.5 text-brand-orange group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </a>
+              <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-brand-orange/15 border border-brand-orange/40 font-mono text-xs sm:text-sm font-semibold text-brand-orange">
+                PARTICIPATION GRATUITE POUR LES ENTREPRISES
+              </span>
+            </div>
+
+            <!-- CTA Principal & Secondaire -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-3">
+              <a
+                href="https://platform.startupsquare.co/orgs/lastartupstation/apply/6b050b076d1a4c001b348f89"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full bg-brand-orange hover:bg-brand-orangeBright text-brand-anthracite font-display font-extrabold text-base shadow-cta hover:shadow-cta-hover transition-all duration-200 transform hover:-translate-y-0.5"
+              >
+                <span>Proposer mon challenge</span>
+                <span class="text-lg leading-none" aria-hidden="true">→</span>
+              </a>
+
+              <a
+                href="#concept"
+                class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-white/[0.06] hover:bg-white/[0.12] border border-white/15 text-white font-display font-semibold text-base transition-colors"
+              >
+                <span>Découvrir le concept</span>
+                <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Colonne Droite : Composition visuelle immersive (Photo collaborative authentique + Terminal agenda.sh) -->
+          <div class="lg:col-span-5 relative">
+            <div class="relative mx-auto max-w-lg lg:max-w-none">
+              
+              <!-- Photographie documentaire d'équipe tech en action -->
+              <div class="relative rounded-2xl overflow-hidden border border-white/15 shadow-2xl aspect-[16/10] bg-brand-navyLight">
+                <img
+                  src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=80"
+                  alt="Équipe de développeurs et créatifs collaborant autour d'un challenge technique"
+                  class="w-full h-full object-cover object-center brightness-90 contrast-105"
+                  onerror="this.onerror=null;this.src='https://placehold.co/900x560/182238/F59E0B?text=HACK+%26+HIRE+CASABLANCA';"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-brand-navy via-brand-navy/30 to-transparent"></div>
+                <div class="absolute top-3.5 left-3.5 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-anthracite/85 backdrop-blur-md border border-white/15">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                  <span class="font-mono text-[11px] text-slate-200 tracking-wide">IMMERSION · PROBLÉMATIQUES RÉELLES</span>
+                </div>
+              </div>
+
+              <!-- Fenêtre Terminal agenda.sh directement inspirée de l'affiche de référence -->
+              <div class="relative -mt-10 sm:-mt-12 mx-2 sm:mx-4 rounded-2xl bg-brand-anthracite/95 backdrop-blur-xl border border-white/15 shadow-terminal overflow-hidden">
+                <!-- Barre supérieure de fenêtre -->
+                <div class="flex items-center justify-between px-4 py-2.5 bg-white/[0.04] border-b border-white/10">
+                  <div class="flex items-center gap-1.5">
+                    <span class="w-2.5 h-2.5 rounded-full bg-brand-orange"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-slate-600"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-slate-600"></span>
+                  </div>
+                  <span class="font-mono text-xs text-slate-400">agenda.sh</span>
+                  <span class="font-mono text-[11px] text-brand-orange">LIVE</span>
+                </div>
+
+                <!-- Contenu Terminal -->
+                <div class="p-4 sm:p-5 font-mono text-xs sm:text-sm space-y-3.5">
+                  <div class="text-slate-300 flex items-center gap-2">
+                    <span class="text-brand-orange font-bold">$</span>
+                    <span>jobsnow --hack-and-hire --casablanca</span>
+                    <span class="inline-block w-2 h-4 bg-brand-orange cursor-blink" aria-hidden="true"></span>
+                  </div>
+
+                  <div class="space-y-2 pt-1 border-t border-white/10">
+                    <div class="flex items-center justify-between gap-3 py-1">
+                      <div class="flex items-center gap-3">
+                        <span class="text-brand-orange font-bold">06.01</span>
+                        <span class="text-white font-semibold">Kick-Off &amp; Briefs Entreprises</span>
+                      </div>
+                      <span class="text-[11px] text-slate-400 hidden sm:inline">Comprendre</span>
+                    </div>
+                    <div class="flex items-center justify-between gap-3 py-1">
+                      <div class="flex items-center gap-3">
+                        <span class="text-brand-orange font-bold">07.01</span>
+                        <span class="text-white font-semibold">Hack &amp; Mentorat Intensif</span>
+                      </div>
+                      <span class="text-[11px] text-slate-400 hidden sm:inline">Construire</span>
+                    </div>
+                    <div class="flex items-center justify-between gap-3 py-1">
+                      <div class="flex items-center gap-3">
+                        <span class="text-brand-orange font-bold">08.01</span>
+                        <span class="text-white font-semibold">Démos &amp; Recrutement Direct</span>
+                      </div>
+                      <span class="text-[11px] text-slate-400 hidden sm:inline">Démontrer</span>
+                    </div>
+                  </div>
+
+                  <!-- Pills des 4 filières en bas du terminal -->
+                  <div class="pt-2.5 border-t border-white/10 flex flex-wrap gap-1.5">
+                    <span class="px-2.5 py-1 rounded-full bg-white/[0.06] border border-white/10 text-[11px] text-slate-200">AI Full Stack</span>
+                    <span class="px-2.5 py-1 rounded-full bg-white/[0.06] border border-white/10 text-[11px] text-slate-200">Generative AI</span>
+                    <span class="px-2.5 py-1 rounded-full bg-white/[0.06] border border-white/10 text-[11px] text-slate-200">Game Dev</span>
+                    <span class="px-2.5 py-1 rounded-full bg-white/[0.06] border border-white/10 text-[11px] text-slate-200">Digital Marketing</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 02 — LE CONCEPT : ET SI LE RECRUTEMENT DEVENAIT UNE EXPÉRIENCE CONCRÈTE ? -->
+    <!-- ===================================================================== -->
+    <section id="concept" class="py-20 sm:py-28 bg-dot-matrix-light border-b border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Parcours visuel dynamique : Challenge → Matching → Création → Recrutement -->
+        <div class="mt-12 reveal">
+          <div class="bg-brand-navy rounded-2xl p-5 sm:p-6 shadow-lg border border-slate-800">
+            <div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3 sm:gap-4">
+              
+              <div class="flex-1 flex items-center gap-3 bg-white/[0.05] border border-white/10 rounded-xl px-4 py-3.5">
+                <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-brand-orange text-brand-anthracite">01</span>
+                <span class="font-display font-bold text-white text-base sm:text-lg">Challenge</span>
+              </div>
+
+              <div class="hidden md:flex items-center justify-center text-brand-orange font-mono font-bold text-xl" aria-hidden="true">→</div>
+
+              <div class="flex-1 flex items-center gap-3 bg-white/[0.05] border border-white/10 rounded-xl px-4 py-3.5">
+                <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-white/10 text-brand-orange">02</span>
+                <span class="font-display font-bold text-white text-base sm:text-lg">Matching</span>
+              </div>
+
+              <div class="hidden md:flex items-center justify-center text-brand-orange font-mono font-bold text-xl" aria-hidden="true">→</div>
+
+              <div class="flex-1 flex items-center gap-3 bg-white/[0.05] border border-white/10 rounded-xl px-4 py-3.5">
+                <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-white/10 text-brand-orange">03</span>
+                <span class="font-display font-bold text-white text-base sm:text-lg">Création</span>
+              </div>
+
+              <div class="hidden md:flex items-center justify-center text-brand-orange font-mono font-bold text-xl" aria-hidden="true">→</div>
+
+              <div class="flex-1 flex items-center gap-3 bg-brand-orange/15 border border-brand-orange/40 rounded-xl px-4 py-3.5">
+                <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-brand-orange text-brand-anthracite">04</span>
+                <span class="font-display font-extrabold text-brand-orange text-base sm:text-lg">Recrutement</span>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Grille 4 étapes visuellement distinctes -->
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+          
+          <!-- Étape 01 -->
+          <article class="reveal group relative bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-brand-orange/60 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-6">
+                <span class="font-mono font-extrabold text-4xl sm:text-5xl text-brand-orange tracking-tighter">01</span>
+                <span class="font-mono text-[11px] uppercase tracking-wider text-slate-500 bg-slate-100 px-2.5 py-1 rounded">Entreprise</span>
+              </div>
+              <h3 class="font-display font-extrabold text-lg sm:text-xl text-brand-darkText uppercase tracking-tight mb-3">
+                VOUS PROPOSEZ
+              </h3>
+              <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                Partagez une problématique réelle, un besoin technique ou un défi rencontré par votre entreprise.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-2 font-mono text-xs text-slate-500">
+              <span class="w-1.5 h-1.5 rounded-full bg-brand-orange shrink-0"></span>
+              <span>Problématique métier concrète</span>
+            </div>
+          </article>
+
+          <!-- Étape 02 (Nouvelle étape Matching) -->
+          <article class="reveal group relative bg-brand-navy text-white rounded-2xl p-7 border-2 border-brand-orange/70 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-6">
+                <span class="font-mono font-extrabold text-4xl sm:text-5xl text-brand-orange tracking-tighter">02</span>
+                <span class="font-mono text-[11px] uppercase tracking-wider text-brand-orange bg-brand-orange/15 border border-brand-orange/30 px-2.5 py-1 rounded">Sélection &amp; Ciblage</span>
+              </div>
+              <h3 class="font-display font-extrabold text-lg sm:text-xl text-white uppercase tracking-tight mb-3">
+                NOUS MATCHONS LES BONS PROFILS
+              </h3>
+              <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                Nous analysons votre besoin afin de sélectionner et mobiliser les talents dont les compétences correspondent exactement à votre challenge.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-white/10 flex items-center gap-2 font-mono text-xs text-brand-orange">
+              <span class="w-1.5 h-1.5 rounded-full bg-brand-orange shrink-0"></span>
+              <span>Matching ciblé sur-mesure</span>
+            </div>
+          </article>
+
+          <!-- Étape 03 -->
+          <article class="reveal group relative bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-brand-orange/60 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-6">
+                <span class="font-mono font-extrabold text-4xl sm:text-5xl text-brand-navy tracking-tighter group-hover:text-brand-orange transition-colors">03</span>
+                <span class="font-mono text-[11px] uppercase tracking-wider text-slate-500 bg-slate-100 px-2.5 py-1 rounded">3 Jours · Sprint</span>
+              </div>
+              <h3 class="font-display font-extrabold text-lg sm:text-xl text-brand-darkText uppercase tracking-tight mb-3">
+                LES TALENTS RELÈVENT LE DÉFI
+              </h3>
+              <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                Pendant trois jours, des équipes de talents travaillent sur votre challenge, avec l'accompagnement de mentors.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-2 font-mono text-xs text-slate-500">
+              <span class="w-1.5 h-1.5 rounded-full bg-brand-navy shrink-0"></span>
+              <span>Prototypage &amp; résolution encadrée</span>
+            </div>
+          </article>
+
+          <!-- Étape 04 -->
+          <article class="reveal group relative bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-brand-orange/60 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-6">
+                <span class="font-mono font-extrabold text-4xl sm:text-5xl text-brand-orange tracking-tighter">04</span>
+                <span class="font-mono text-[11px] uppercase tracking-wider text-slate-500 bg-slate-100 px-2.5 py-1 rounded">Démonstration &amp; Recrutement</span>
+              </div>
+              <h3 class="font-display font-extrabold text-lg sm:text-xl text-brand-darkText uppercase tracking-tight mb-3">
+                VOUS IDENTIFIEZ VOS FUTURS TALENTS
+              </h3>
+              <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                Assistez aux présentations, évaluez les réalisations et échangez directement avec les profils qui correspondent à vos besoins.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-2 font-mono text-xs text-slate-500">
+              <span class="w-1.5 h-1.5 rounded-full bg-brand-orange shrink-0"></span>
+              <span>Évaluation sur preuves réelles</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 03 — POURQUOI PARTICIPER ?                                    -->
+    <!-- ===================================================================== -->
+    <section id="pourquoi" class="py-20 sm:py-28 bg-dot-matrix text-white border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          
+          <!-- Colonne Éditoriale Gauche -->
+          <div class="lg:col-span-5 space-y-6 reveal">
+            <div>
+              <span class="badge-slant bg-brand-orange px-3 py-1 rounded">
+                <span class="font-mono text-xs font-bold uppercase tracking-wider text-brand-anthracite">
+                  // VALEUR AJOUTÉE RECRUTEURS
+                </span>
+              </span>
+            </div>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight leading-tight">
+              Recrutez autrement. <span class="text-brand-orange">Évaluez concrètement.</span>
+            </h2>
+            <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
+              Hack &amp; Hire remplace les forums de recrutement classique par une mise en situation réelle : vous observez comment les talents réfléchissent, collaborent et livrent sous contrainte de temps.
+            </p>
+
+            <!-- Photo documentaire authentique de présentation / travail collaboratif -->
+            <div class="rounded-2xl overflow-hidden border border-white/15 bg-brand-navyLight">
+              <img
+                src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=80"
+                alt="Session collaborative entre professionnels et talents numériques"
+                class="w-full h-56 object-cover"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x450/182238/F59E0B?text=RECRUTEMENT+EN+ACTION';"
+              />
+            </div>
+
+            <div class="pt-2">
+              <a
+                href="https://platform.startupsquare.co/orgs/lastartupstation/apply/6b050b076d1a4c001b348f89"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full bg-brand-orange hover:bg-brand-orangeBright text-brand-anthracite font-display font-bold text-sm sm:text-base shadow-cta transition-all duration-200"
+              >
+                <span>Participer à l'événement</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Grille 2x2 des 4 Bénéfices Principaux -->
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+            
+            <!-- Bénéfice 1 -->
+            <div class="reveal rounded-2xl bg-brand-navyLight/90 border border-white/10 hover:border-brand-orange/50 p-7 transition-all duration-300">
+              <div class="w-12 h-12 rounded-xl bg-brand-orange/15 border border-brand-orange/30 flex items-center justify-center text-brand-orange mb-5">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white mb-2.5">
+                Des compétences en action
+              </h3>
+              <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                Observez les talents mettre en pratique leurs connaissances sur des problématiques réelles.
+              </p>
+            </div>
+
+            <!-- Bénéfice 2 -->
+            <div class="reveal rounded-2xl bg-brand-navyLight/90 border border-white/10 hover:border-brand-orange/50 p-7 transition-all duration-300">
+              <div class="w-12 h-12 rounded-xl bg-brand-orange/15 border border-brand-orange/30 flex items-center justify-center text-brand-orange mb-5">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white mb-2.5">
+                Une évaluation plus concrète
+              </h3>
+              <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                Découvrez leur raisonnement, leur créativité, leur autonomie et leur capacité à travailler en équipe.
+              </p>
+            </div>
+
+            <!-- Bénéfice 3 -->
+            <div class="reveal rounded-2xl bg-brand-navyLight/90 border border-white/10 hover:border-brand-orange/50 p-7 transition-all duration-300">
+              <div class="w-12 h-12 rounded-xl bg-brand-orange/15 border border-brand-orange/30 flex items-center justify-center text-brand-orange mb-5">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white mb-2.5">
+                Un gain de temps dans la présélection
+              </h3>
+              <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                Identifiez des profils pertinents à travers leurs réalisations.
+              </p>
+            </div>
+
+            <!-- Bénéfice 4 -->
+            <div class="reveal rounded-2xl bg-brand-navyLight/90 border border-white/10 hover:border-brand-orange/50 p-7 transition-all duration-300">
+              <div class="w-12 h-12 rounded-xl bg-brand-orange/15 border border-brand-orange/30 flex items-center justify-center text-brand-orange mb-5">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white mb-2.5">
+                Une rencontre directe avec les talents
+              </h3>
+              <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                Échangez avec les participants et repérez les personnes correspondant à vos besoins.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 04 — QUATRE FILIÈRES, UN VIVIER DE TALENTS                    -->
+    <!-- ===================================================================== -->
+    <section id="filieres" class="py-20 sm:py-28 bg-dot-matrix-light border-b border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="max-w-3xl reveal">
+          <div class="mb-4">
+            <span class="badge-slant bg-brand-navy px-3 py-1 rounded">
+              <span class="font-mono text-xs font-semibold uppercase tracking-wider text-brand-orange">
+                // QUATRE FILIÈRES, UN VIVIER DE TALENTS
+              </span>
+            </span>
+          </div>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-brand-darkText tracking-tight leading-tight">
+            Les compétences dont votre <span class="text-brand-orangeBright">entreprise a besoin.</span>
+          </h2>
+          <p class="mt-4 text-slate-600 text-base sm:text-lg leading-relaxed">
+            Des profils spécialisés mobilisés autour de vos enjeux techniques, produits et digitaux.
+          </p>
+        </div>
+
+        <!-- 4 Blocs visuels distincts avec identité graphique propre -->
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+          
+          <!-- Filière 1 : AI FULL STACK -->
+          <article class="reveal group rounded-2xl bg-brand-navy text-white p-7 sm:p-8 border border-slate-800 shadow-md hover:shadow-xl transition-all duration-300 relative overflow-hidden">
+            <div class="flex items-start justify-between gap-4 mb-6">
+              <div>
+                <span class="font-mono text-xs text-brand-orange uppercase tracking-widest">FILIÈRE // 01</span>
+                <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white mt-1">
+                  AI FULL STACK
+                </h3>
+              </div>
+              <!-- Schéma SVG Architecture Web & API -->
+              <div class="w-14 h-14 rounded-xl bg-white/[0.06] border border-white/10 flex items-center justify-center shrink-0">
+                <svg class="w-8 h-8 text-brand-orange" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="4" y="5" width="24" height="7" rx="1.5" />
+                  <rect x="4" y="14" width="24" height="7" rx="1.5" />
+                  <rect x="4" y="23" width="24" height="4" rx="1" />
+                  <circle cx="8" cy="8.5" r="1" fill="currentColor" />
+                  <circle cx="8" cy="17.5" r="1" fill="currentColor" />
+                </svg>
+              </div>
+            </div>
+            <p class="text-slate-300 text-base leading-relaxed mb-6">
+              Développement d'applications web complètes, intégration de l'intelligence artificielle et solutions digitales.
+            </p>
+            <div class="flex flex-wrap gap-2 font-mono text-xs">
+              <span class="px-3 py-1 rounded-full bg-white/[0.07] text-slate-200 border border-white/10">Front-End &amp; Back-End</span>
+              <span class="px-3 py-1 rounded-full bg-white/[0.07] text-slate-200 border border-white/10">APIs &amp; Cloud</span>
+              <span class="px-3 py-1 rounded-full bg-brand-orange/15 text-brand-orange border border-brand-orange/30">Intégration IA</span>
+            </div>
+          </article>
+
+          <!-- Filière 2 : GENERATIVE AI -->
+          <article class="reveal group rounded-2xl bg-white text-brand-darkText p-7 sm:p-8 border-2 border-brand-navy shadow-md hover:shadow-xl transition-all duration-300 relative overflow-hidden">
+            <div class="flex items-start justify-between gap-4 mb-6">
+              <div>
+                <span class="font-mono text-xs text-brand-orangeBright font-semibold uppercase tracking-widest">FILIÈRE // 02</span>
+                <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-brand-darkText mt-1">
+                  GENERATIVE AI
+                </h3>
+              </div>
+              <!-- Schéma SVG Réseau d'Agents & Workflows -->
+              <div class="w-14 h-14 rounded-xl bg-brand-navy text-brand-orange flex items-center justify-center shrink-0">
+                <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="8" cy="16" r="3" />
+                  <circle cx="24" cy="8" r="3" />
+                  <circle cx="24" cy="24" r="3" />
+                  <path d="M10.8 14.6L21.2 9.4M10.8 17.4L21.2 22.6" />
+                </svg>
+              </div>
+            </div>
+            <p class="text-slate-600 text-base leading-relaxed mb-6">
+              Modèles génératifs, agents intelligents, automatisation et solutions métier augmentées par l'IA.
+            </p>
+            <div class="flex flex-wrap gap-2 font-mono text-xs">
+              <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-800 border border-slate-200">Agents Intelligents</span>
+              <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-800 border border-slate-200">Automatisation</span>
+              <span class="px-3 py-1 rounded-full bg-brand-orange/15 text-brand-darkText border border-brand-orange/40 font-semibold">LLM &amp; RAG</span>
+            </div>
+          </article>
+
+          <!-- Filière 3 : GAME DEVELOPMENT -->
+          <article class="reveal group rounded-2xl bg-white text-brand-darkText p-7 sm:p-8 border border-slate-200 shadow-md hover:border-brand-orange hover:shadow-xl transition-all duration-300 relative overflow-hidden">
+            <div class="flex items-start justify-between gap-4 mb-6">
+              <div>
+                <span class="font-mono text-xs text-slate-500 font-semibold uppercase tracking-widest">FILIÈRE // 03</span>
+                <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-brand-darkText mt-1">
+                  GAME DEVELOPMENT
+                </h3>
+              </div>
+              <!-- Schéma SVG Grille 3D / Temps réel -->
+              <div class="w-14 h-14 rounded-xl bg-brand-orange/15 border border-brand-orange/30 text-brand-orangeBright flex items-center justify-center shrink-0">
+                <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <polygon points="16,4 27,10.5 27,21.5 16,28 5,21.5 5,10.5" />
+                  <polyline points="5,10.5 16,17 27,10.5" />
+                  <line x1="16" y1="17" x2="16" y2="28" />
+                </svg>
+              </div>
+            </div>
+            <p class="text-slate-600 text-base leading-relaxed mb-6">
+              Développement de jeux vidéo, expériences interactives, environnements immersifs et technologies temps réel.
+            </p>
+            <div class="flex flex-wrap gap-2 font-mono text-xs">
+              <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-800 border border-slate-200">3D &amp; Temps Réel</span>
+              <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-800 border border-slate-200">Expériences Interactives</span>
+              <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-800 border border-slate-200">Gamification</span>
+            </div>
+          </article>
+
+          <!-- Filière 4 : DIGITAL MARKETING -->
+          <article class="reveal group rounded-2xl bg-brand-navyLight text-white p-7 sm:p-8 border border-slate-800 shadow-md hover:shadow-xl transition-all duration-300 relative overflow-hidden">
+            <div class="flex items-start justify-between gap-4 mb-6">
+              <div>
+                <span class="font-mono text-xs text-brand-orange uppercase tracking-widest">FILIÈRE // 04</span>
+                <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white mt-1">
+                  DIGITAL MARKETING
+                </h3>
+              </div>
+              <!-- Schéma SVG Courbe de croissance & Data -->
+              <div class="w-14 h-14 rounded-xl bg-white/[0.06] border border-white/10 text-brand-orange flex items-center justify-center shrink-0">
+                <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <polyline points="5,23 12,16 17,19 27,8" />
+                  <polyline points="20,8 27,8 27,15" />
+                </svg>
+              </div>
+            </div>
+            <p class="text-slate-300 text-base leading-relaxed mb-6">
+              Acquisition digitale, stratégie de contenu, social media, campagnes marketing et analyse de données.
+            </p>
+            <div class="flex flex-wrap gap-2 font-mono text-xs">
+              <span class="px-3 py-1 rounded-full bg-white/[0.07] text-slate-200 border border-white/10">Acquisition &amp; Growth</span>
+              <span class="px-3 py-1 rounded-full bg-white/[0.07] text-slate-200 border border-white/10">Content &amp; Social</span>
+              <span class="px-3 py-1 rounded-full bg-brand-orange/15 text-brand-orange border border-brand-orange/30">Data Analytics</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 05 — COMMENT SOUMETTRE VOTRE CHALLENGE ? (SECTION STRATÉGIQUE) -->
+    <!-- ===================================================================== -->
+    <section id="challenge" class="py-20 sm:py-28 bg-dot-matrix text-white border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- En-tête de réassurance -->
+        <div class="max-w-3xl reveal">
+          <div class="mb-4">
+            <span class="badge-slant bg-brand-orange px-3 py-1 rounded">
+              <span class="font-mono text-xs font-bold uppercase tracking-wider text-brand-anthracite">
+                // SIMPLICITÉ &amp; ACCOMPAGNEMENT
+              </span>
+            </span>
+          </div>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight leading-tight">
+            Vous avez un besoin. <span class="text-brand-orange">Nous vous aidons à en faire un challenge.</span>
+          </h2>
+          <p class="mt-5 text-slate-300 text-base sm:text-lg leading-relaxed">
+            Pas besoin de préparer un cahier des charges complexe ou de concevoir un exercice de recrutement. Il vous suffit de nous présenter une problématique rencontrée par votre entreprise.
+          </p>
+        </div>
+
+        <!-- Grille principale : Accompagnement (Gauche) + Exemples Interactifs (Droite) -->
+        <div class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+          
+          <!-- Colonne Gauche : Notre équipe vous accompagne -->
+          <div class="lg:col-span-5 bg-brand-navyLight/90 border border-white/10 rounded-2xl p-7 sm:p-8 reveal">
+            <h3 class="font-display font-bold text-xl text-white mb-6 flex items-center gap-2.5">
+              <span class="font-mono text-brand-orange text-sm">//</span>
+              <span>Notre équipe vous accompagne pour :</span>
+            </h3>
+
+            <ul class="space-y-4">
+              <li class="flex items-start gap-3.5">
+                <span class="mt-0.5 w-6 h-6 rounded-full bg-brand-orange/20 border border-brand-orange/50 text-brand-orange font-mono text-xs font-bold flex items-center justify-center shrink-0">1</span>
+                <span class="text-slate-200 font-medium">Comprendre votre besoin.</span>
+              </li>
+              <li class="flex items-start gap-3.5">
+                <span class="mt-0.5 w-6 h-6 rounded-full bg-brand-orange/20 border border-brand-orange/50 text-brand-orange font-mono text-xs font-bold flex items-center justify-center shrink-0">2</span>
+                <span class="text-slate-200 font-medium">Clarifier et structurer votre problématique.</span>
+              </li>
+              <li class="flex items-start gap-3.5">
+                <span class="mt-0.5 w-6 h-6 rounded-full bg-brand-orange/20 border border-brand-orange/50 text-brand-orange font-mono text-xs font-bold flex items-center justify-center shrink-0">3</span>
+                <span class="text-slate-200 font-medium">Transformer votre besoin en challenge adapté aux compétences des participants.</span>
+              </li>
+              <li class="flex items-start gap-3.5">
+                <span class="mt-0.5 w-6 h-6 rounded-full bg-brand-orange/20 border border-brand-orange/50 text-brand-orange font-mono text-xs font-bold flex items-center justify-center shrink-0">4</span>
+                <span class="text-slate-200 font-medium">Vous accompagner dans la soumission de votre challenge.</span>
+              </li>
+            </ul>
+
+            <div class="mt-8 pt-6 border-t border-white/10">
+              <p class="font-mono text-xs text-slate-400">
+                Zéro charge administrative lourde pour vos équipes RH ou techniques.
+              </p>
+            </div>
+          </div>
+
+          <!-- Colonne Droite : Exemples de challenges possibles (interactifs) -->
+          <div class="lg:col-span-7 bg-brand-anthracite border border-white/15 rounded-2xl p-6 sm:p-8 shadow-xl reveal">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+              <h3 class="font-display font-bold text-xl text-white">
+                Exemples de challenges possibles
+              </h3>
+              <span class="font-mono text-xs text-brand-orange">Cliquez pour voir la traduction en challenge</span>
+            </div>
+
+            <!-- Liste des 5 exemples exacts du brief -->
+            <div class="space-y-2.5" id="challenge-examples-list" role="tablist" aria-label="Exemples de challenges">
+              <button
+                type="button"
+                data-example="0"
+                class="challenge-example-btn w-full text-left px-4 py-3.5 rounded-xl border border-brand-orange bg-brand-orange/15 text-white font-medium text-sm sm:text-base transition-all flex items-center justify-between gap-3"
+                aria-selected="true"
+              >
+                <span>« Comment automatiser une tâche répétitive dans notre entreprise ? »</span>
+                <span class="font-mono text-xs text-brand-orange shrink-0">Voir →</span>
+              </button>
+
+              <button
+                type="button"
+                data-example="1"
+                class="challenge-example-btn w-full text-left px-4 py-3.5 rounded-xl border border-white/10 bg-white/[0.03] hover:bg-white/[0.07] text-slate-200 font-medium text-sm sm:text-base transition-all flex items-center justify-between gap-3"
+                aria-selected="false"
+              >
+                <span>« Comment améliorer l'expérience utilisateur de notre plateforme ? »</span>
+                <span class="font-mono text-xs text-slate-400 shrink-0">Voir →</span>
+              </button>
+
+              <button
+                type="button"
+                data-example="2"
+                class="challenge-example-btn w-full text-left px-4 py-3.5 rounded-xl border border-white/10 bg-white/[0.03] hover:bg-white/[0.07] text-slate-200 font-medium text-sm sm:text-base transition-all flex items-center justify-between gap-3"
+                aria-selected="false"
+              >
+                <span>« Comment développer une solution digitale répondant à un besoin métier ? »</span>
+                <span class="font-mono text-xs text-slate-400 shrink-0">Voir →</span>
+              </button>
+
+              <button
+                type="button"
+                data-example="3"
+                class="challenge-example-btn w-full text-left px-4 py-3.5 rounded-xl border border-white/10 bg-white/[0.03] hover:bg-white/[0.07] text-slate-200 font-medium text-sm sm:text-base transition-all flex items-center justify-between gap-3"
+                aria-selected="false"
+              >
+                <span>« Comment optimiser notre acquisition et notre visibilité digitale ? »</span>
+                <span class="font-mono text-xs text-slate-400 shrink-0">Voir →</span>
+              </button>
+
+              <button
+                type="button"
+                data-example="4"
+                class="challenge-example-btn w-full text-left px-4 py-3.5 rounded-xl border border-white/10 bg-white/[0.03] hover:bg-white/[0.07] text-slate-200 font-medium text-sm sm:text-base transition-all flex items-center justify-between gap-3"
+                aria-selected="false"
+              >
+                <span>« Comment intégrer l'IA dans l'un de nos processus internes ? »</span>
+                <span class="font-mono text-xs text-slate-400 shrink-0">Voir →</span>
+              </button>
+            </div>
+
+            <!-- Aperçu structuré généré dynamiquement -->
+            <div id="challenge-preview-box" class="mt-5 rounded-xl bg-brand-navy border border-white/10 p-4 sm:p-5 font-mono text-xs sm:text-sm">
+              <div class="flex items-center justify-between text-brand-orange mb-2">
+                <span id="preview-track">// FILIÈRE RECOMMANDÉE : GENERATIVE AI &amp; AI FULL STACK</span>
+                <span>Livrable : Prototype 72h</span>
+              </div>
+              <p id="preview-output" class="text-slate-300 leading-relaxed font-sans text-sm">
+                <strong class="text-white">Format Hack &amp; Hire :</strong> Les équipes conçoivent un workflow automatisé fonctionnel (extraction, traitement et validation de données) testable en direct lors de la session finale.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Bannière de mise en évidence du message stratégique + CTA -->
+        <div class="mt-12 reveal rounded-2xl bg-gradient-to-r from-brand-orange to-brand-orangeBright p-7 sm:p-10 text-brand-anthracite shadow-cta">
+          <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+            <div class="max-w-2xl">
+              <p class="font-mono text-xs font-bold uppercase tracking-widest text-brand-anthracite/80 mb-2">
+                // NOTRE ENGAGEMENT
+              </p>
+              <p class="font-display font-extrabold text-xl sm:text-2xl lg:text-3xl leading-snug">
+                Vous apportez le problème.<br />
+                Les talents imaginent la solution.<br />
+                Nous vous accompagnons à chaque étape.
+              </p>
+            </div>
+            <a
+              href="https://platform.startupsquare.co/orgs/lastartupstation/apply/6b050b076d1a4c001b348f89"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full bg-brand-anthracite hover:bg-brand-navy text-white font-display font-bold text-base shadow-lg transition-all duration-200 shrink-0"
+            >
+              <span>Soumettre mon challenge</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 06 — LE PROGRAMME SUR TROIS JOURS                             -->
+    <!-- ===================================================================== -->
+    <section id="programme" class="py-20 sm:py-28 bg-dot-matrix-light border-b border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="max-w-3xl reveal">
+          <div class="mb-4">
+            <span class="badge-slant bg-brand-navy px-3 py-1 rounded">
+              <span class="font-mono text-xs font-semibold uppercase tracking-wider text-brand-orange">
+                // LE PROGRAMME SUR TROIS JOURS
+              </span>
+            </span>
+          </div>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-brand-darkText tracking-tight leading-tight">
+            Trois jours. Des challenges réels. <span class="text-brand-orangeBright">Des tech talents en action.</span>
+          </h2>
+        </div>
+
+        <!-- Progression visuelle : Comprendre → Construire → Démontrer -->
+        <div class="mt-10 reveal">
+          <div class="inline-flex flex-wrap items-center gap-2 sm:gap-4 px-5 py-3 rounded-full bg-white border border-slate-200 shadow-sm font-mono text-xs sm:text-sm font-bold">
+            <span class="text-brand-navy">01. Comprendre</span>
+            <span class="text-brand-orange">→</span>
+            <span class="text-brand-navy">02. Construire</span>
+            <span class="text-brand-orange">→</span>
+            <span class="text-brand-orangeBright">03. Démontrer</span>
+          </div>
+        </div>
+
+        <!-- Timeline horizontale 3 colonnes -->
+        <div class="mt-10 grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8 relative">
+          
+          <!-- JOUR 01 -->
+          <article class="reveal rounded-2xl bg-white border border-slate-200 p-7 sm:p-8 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 pb-5 mb-5 border-b border-slate-100">
+                <span class="font-mono text-xs font-bold uppercase tracking-wider text-slate-500">
+                  JOUR 01 — MERCREDI 06 JANVIER
+                </span>
+                <span class="px-2.5 py-0.5 rounded bg-slate-100 font-mono text-xs font-semibold text-brand-navy">
+                  Comprendre
+                </span>
+              </div>
+              <div class="inline-block px-3 py-1 rounded-md bg-brand-navy text-brand-orange font-mono font-bold text-sm mb-3">
+                KICK-OFF
+              </div>
+              <p class="text-slate-700 text-base leading-relaxed">
+                Présentation des challenges par les entreprises, constitution des équipes et lancement des travaux.
+              </p>
+            </div>
+            <div class="mt-8 pt-4 border-t border-slate-100 flex items-center justify-between font-mono text-xs text-slate-400">
+              <span>PHASE 01 / 03</span>
+              <span class="text-brand-navy font-semibold">Brief &amp; Cadrage</span>
+            </div>
+          </article>
+
+          <!-- JOUR 02 -->
+          <article class="reveal rounded-2xl bg-white border border-slate-200 p-7 sm:p-8 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 pb-5 mb-5 border-b border-slate-100">
+                <span class="font-mono text-xs font-bold uppercase tracking-wider text-slate-500">
+                  JOUR 02 — JEUDI 07 JANVIER
+                </span>
+                <span class="px-2.5 py-0.5 rounded bg-slate-100 font-mono text-xs font-semibold text-brand-navy">
+                  Construire
+                </span>
+              </div>
+              <div class="inline-block px-3 py-1 rounded-md bg-brand-navy text-brand-orange font-mono font-bold text-sm mb-3">
+                HACK
+              </div>
+              <p class="text-slate-700 text-base leading-relaxed">
+                Les équipes travaillent sur les problématiques proposées, développent leurs idées et construisent leurs solutions avec l'appui de mentors.
+              </p>
+            </div>
+            <div class="mt-8 pt-4 border-t border-slate-100 flex items-center justify-between font-mono text-xs text-slate-400">
+              <span>PHASE 02 / 03</span>
+              <span class="text-brand-navy font-semibold">Production &amp; Mentorat</span>
+            </div>
+          </article>
+
+          <!-- JOUR 03 -->
+          <article class="reveal rounded-2xl bg-brand-navy text-white border-2 border-brand-orange p-7 sm:p-8 shadow-xl flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 pb-5 mb-5 border-b border-white/10">
+                <span class="font-mono text-xs font-bold uppercase tracking-wider text-brand-orange">
+                  JOUR 03 — VENDREDI 08 JANVIER
+                </span>
+                <span class="px-2.5 py-0.5 rounded bg-brand-orange text-brand-anthracite font-mono text-xs font-bold">
+                  Démontrer
+                </span>
+              </div>
+              <div class="inline-block px-3 py-1 rounded-md bg-brand-orange text-brand-anthracite font-mono font-extrabold text-sm mb-3">
+                HIRE
+              </div>
+              <p class="text-slate-200 text-base leading-relaxed">
+                Présentation des projets, démonstrations devant les entreprises et rencontres avec les talents pour identifier les profils à recruter, sans obligation de recrutement.
+              </p>
+            </div>
+            <div class="mt-8 pt-4 border-t border-white/10 flex items-center justify-between font-mono text-xs text-slate-400">
+              <span>PHASE 03 / 03</span>
+              <span class="text-brand-orange font-semibold">Démos &amp; Recrutement</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 07 — INFORMATIONS PRATIQUES                                   -->
+    <!-- ===================================================================== -->
+    <section id="infos" class="py-16 sm:py-24 bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal">
+          <div>
+            <span class="font-mono text-xs font-bold uppercase tracking-widest text-brand-orangeBright">
+              // REPÈRES CLÉS
+            </span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-darkText mt-1">
+              Informations pratiques
+            </h2>
+          </div>
+          <span class="font-mono text-xs text-slate-500">Édition 2027 · Casablanca</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 reveal">
+          
+          <!-- QUAND ? -->
+          <div class="rounded-2xl bg-brand-offwhite border border-slate-200 p-6">
+            <span class="font-mono text-xs font-bold uppercase tracking-wider text-brand-orangeBright">QUAND ?</span>
+            <p class="font-display font-extrabold text-xl text-brand-darkText mt-2">
+              6, 7 et 8 janvier 2027.
+            </p>
+          </div>
+
+          <!-- OÙ ? -->
+          <a
+            href="https://share.google/tlJrqvjDl9OgYqx9i"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="block rounded-2xl bg-brand-offwhite hover:bg-slate-100 border border-slate-200 hover:border-brand-orangeBright p-6 transition-colors group"
+            title="Voir l'OFEC Casablanca sur Google Maps"
+          >
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-bold uppercase tracking-wider text-brand-orangeBright">OÙ ?</span>
+              <span class="font-mono text-xs text-slate-500 group-hover:text-brand-orangeBright transition-colors">Maps ↗</span>
+            </div>
+            <p class="font-display font-extrabold text-xl text-brand-darkText mt-2">
+              Foire Internationale de Casablanca — OFEC.
+            </p>
+          </a>
+
+          <!-- PARTICIPATION -->
+          <div class="rounded-2xl bg-brand-navy text-white border border-brand-navy p-6">
+            <span class="font-mono text-xs font-bold uppercase tracking-wider text-brand-orange">PARTICIPATION :</span>
+            <p class="font-display font-extrabold text-xl text-white mt-2">
+              Gratuite pour les entreprises.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- NOUVELLE SECTION — RETOUR EN IMAGES SUR LES ÉDITIONS PRÉCÉDENTES       -->
+    <!-- ===================================================================== -->
+    <section id="retour-images" class="py-20 sm:py-28 bg-dot-matrix text-white border-b border-white/10 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- En-tête de section -->
+        <div class="max-w-3xl reveal">
+          <div class="mb-4">
+            <span class="badge-slant bg-brand-orange px-3 py-1 rounded">
+              <span class="font-mono text-xs font-bold uppercase tracking-wider text-brand-anthracite">
+                // RETOUR EN IMAGES
+              </span>
+            </span>
+          </div>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight leading-tight">
+            Retour en images sur les <span class="text-brand-orange">éditions précédentes Hack &amp; Hire.</span>
+          </h2>
+        </div>
+
+        <!-- Grille des 3 éditions précédentes au-dessus de la galerie -->
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-5 lg:gap-6 reveal">
+          
+          <!-- Édition 1 -->
+          <article class="rounded-2xl bg-brand-navyLight/95 border border-white/15 hover:border-brand-orange/60 p-6 transition-all duration-300">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="font-mono text-xs font-bold px-2.5 py-1 rounded bg-brand-orange text-brand-anthracite">
+                ÉDITION 01
+              </span>
+              <span class="font-mono text-xs text-brand-orange font-semibold">
+                21–23 juillet 2026
+              </span>
+            </div>
+            <h3 class="font-display font-extrabold text-xl text-white">
+              1 — Hack &amp; Hire 1
+            </h3>
+            <p class="mt-2 font-mono text-xs text-slate-400">
+              21–23 juillet 2026 · Challenges Tech &amp; Digital
+            </p>
+          </article>
+
+          <!-- Édition 2 -->
+          <article class="rounded-2xl bg-brand-navyLight/95 border border-white/15 hover:border-brand-orange/60 p-6 transition-all duration-300">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="font-mono text-xs font-bold px-2.5 py-1 rounded bg-brand-orange text-brand-anthracite">
+                ÉDITION 02
+              </span>
+              <span class="font-mono text-xs text-brand-orange font-semibold">
+                22–24 septembre 2026
+              </span>
+            </div>
+            <h3 class="font-display font-extrabold text-xl text-white">
+              2 — Hack &amp; Hire 2 EdTech
+            </h3>
+            <p class="mt-2 font-mono text-xs text-slate-400">
+              22–24 septembre 2026 · Spéciale EdTech
+            </p>
+          </article>
+
+          <!-- Édition 3 -->
+          <article class="rounded-2xl bg-brand-navyLight/95 border border-white/15 hover:border-brand-orange/60 p-6 transition-all duration-300">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="font-mono text-xs font-bold px-2.5 py-1 rounded bg-brand-orange text-brand-anthracite">
+                ÉDITION 03
+              </span>
+              <span class="font-mono text-xs text-brand-orange font-semibold">
+                29–30 octobre 2026
+              </span>
+            </div>
+            <h3 class="font-display font-extrabold text-xl text-white">
+              3 — Hack &amp; Hire 3 Marketing Digital
+            </h3>
+            <p class="mt-2 font-mono text-xs text-slate-400">
+              29–30 octobre 2026 · Spéciale Marketing Digital
+            </p>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- Ligne déroulante horizontale fluide des 10 photos (ph1.jpg à ph10.jpg) -->
+      <div class="mt-12 marquee-wrapper relative w-full overflow-x-auto sm:overflow-hidden py-2" aria-label="Galerie photo déroulante des éditions Hack & Hire">
+        <div id="gallery-marquee-track" class="marquee-track gap-5 px-4">
+          <!-- Série principale des 10 photos ph1.jpg à ph10.jpg -->
+          <figure class="group relative w-72 sm:w-80 md:w-96 aspect-[4/3] rounded-2xl overflow-hidden border border-white/15 bg-brand-anthracite shrink-0 shadow-lg">
+            <img src="ph1.jpg" alt="Hack & Hire — Moment fort 01" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null;this.src='https://placehold.co/640x480/141927/FF8210?text=HACK+%26+HIRE+·+01';" />
+            <figcaption class="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-brand-anthracite/95 via-brand-anthracite/60 to-transparent flex items-center justify-between font-mono text-xs">
+              <span class="text-white font-semibold">Hack &amp; Hire · Immersion</span>
+              <span class="text-brand-orange">01 / 10</span>
+            </figcaption>
+          </figure>
+
+          <figure class="group relative w-72 sm:w-80 md:w-96 aspect-[4/3] rounded-2xl overflow-hidden border border-white/15 bg-brand-anthracite shrink-0 shadow-lg">
+            <img src="ph2.jpg" alt="Hack & Hire — Moment fort 02" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null;this.src='https://placehold.co/640x480/141927/FF8210?text=HACK+%26+HIRE+·+02';" />
+            <figcaption class="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-brand-anthracite/95 via-brand-anthracite/60 to-transparent flex items-center justify-between font-mono text-xs">
+              <span class="text-white font-semibold">Hack &amp; Hire · Collaboration</span>
+              <span class="text-brand-orange">02 / 10</span>
+            </figcaption>
+          </figure>
+
+          <figure class="group relative w-72 sm:w-80 md:w-96 aspect-[4/3] rounded-2xl overflow-hidden border border-white/15 bg-brand-anthracite shrink-0 shadow-lg">
+            <img src="ph3.jpg" alt="Hack & Hire — Moment fort 03" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null;this.src='https://placehold.co/640x480/141927/FF8210?text=HACK+%26+HIRE+·+03';" />
+            <figcaption class="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-brand-anthracite/95 via-brand-anthracite/60 to-transparent flex items-center justify-between font-mono text-xs">
+              <span class="text-white font-semibold">Hack &amp; Hire · Sprint</span>
+              <span class="text-brand-orange">03 / 10</span>
+            </figcaption>
+          </figure>
+
+          <figure class="group relative w-72 sm:w-80 md:w-96 aspect-[4/3] rounded-2xl overflow-hidden border border-white/15 bg-brand-anthracite shrink-0 shadow-lg">
+            <img src="ph4.jpg" alt="Hack & Hire — Moment fort 04" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null;this.src='https://placehold.co/640x480/141927/FF8210?text=HACK+%26+HIRE+·+04';" />
+            <figcaption class="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-brand-anthracite/95 via-brand-anthracite/60 to-transparent flex items-center justify-between font-mono text-xs">
+              <span class="text-white font-semibold">Hack &amp; Hire · Mentorat</span>
+              <span class="text-brand-orange">04 / 10</span>
+            </figcaption>
+          </figure>
+
+          <figure class="group relative w-72 sm:w-80 md:w-96 aspect-[4/3] rounded-2xl overflow-hidden border border-white/15 bg-brand-anthracite shrink-0 shadow-lg">
+            <img src="ph5.jpg" alt="Hack & Hire — Moment fort 05" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null;this.src='https://placehold.co/640x480/141927/FF8210?text=HACK+%26+HIRE+·+05';" />
+            <figcaption class="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-brand-anthracite/95 via-brand-anthracite/60 to-transparent flex items-center justify-between font-mono text-xs">
+              <span class="text-white font-semibold">Hack &amp; Hire · Prototypage</span>
+              <span class="text-brand-orange">05 / 10</span>
+            </figcaption>
+          </figure>
+
+          <figure class="group relative w-72 sm:w-80 md:w-96 aspect-[4/3] rounded-2xl overflow-hidden border border-white/15 bg-brand-anthracite shrink-0 shadow-lg">
+            <img src="ph6.jpg" alt="Hack & Hire — Moment fort 06" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null;this.src='https://placehold.co/640x480/141927/FF8210?text=HACK+%26+HIRE+·+06';" />
+            <figcaption class="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-brand-anthracite/95 via-brand-anthracite/60 to-transparent flex items-center justify-between font-mono text-xs">
+              <span class="text-white font-semibold">Hack &amp; Hire · Échanges B2B</span>
+              <span class="text-brand-orange">06 / 10</span>
+            </figcaption>
+          </figure>
+
+          <figure class="group relative w-72 sm:w-80 md:w-96 aspect-[4/3] rounded-2xl overflow-hidden border border-white/15 bg-brand-anthracite shrink-0 shadow-lg">
+            <img src="ph7.jpg" alt="Hack & Hire — Moment fort 07" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null;this.src='https://placehold.co/640x480/141927/FF8210?text=HACK+%26+HIRE+·+07';" />
+            <figcaption class="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-brand-anthracite/95 via-brand-anthracite/60 to-transparent flex items-center justify-between font-mono text-xs">
+              <span class="text-white font-semibold">Hack &amp; Hire · Démonstration</span>
+              <span class="text-brand-orange">07 / 10</span>
+            </figcaption>
+          </figure>
+
+          <figure class="group relative w-72 sm:w-80 md:w-96 aspect-[4/3] rounded-2xl overflow-hidden border border-white/15 bg-brand-anthracite shrink-0 shadow-lg">
+            <img src="ph8.jpg" alt="Hack & Hire — Moment fort 08" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null;this.src='https://placehold.co/640x480/141927/FF8210?text=HACK+%26+HIRE+·+08';" />
+            <figcaption class="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-brand-anthracite/95 via-brand-anthracite/60 to-transparent flex items-center justify-between font-mono text-xs">
+              <span class="text-white font-semibold">Hack &amp; Hire · Pitch Final</span>
+              <span class="text-brand-orange">08 / 10</span>
+            </figcaption>
+          </figure>
+
+          <figure class="group relative w-72 sm:w-80 md:w-96 aspect-[4/3] rounded-2xl overflow-hidden border border-white/15 bg-brand-anthracite shrink-0 shadow-lg">
+            <img src="ph9.jpg" alt="Hack & Hire — Moment fort 09" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null;this.src='https://placehold.co/640x480/141927/FF8210?text=HACK+%26+HIRE+·+09';" />
+            <figcaption class="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-brand-anthracite/95 via-brand-anthracite/60 to-transparent flex items-center justify-between font-mono text-xs">
+              <span class="text-white font-semibold">Hack &amp; Hire · Talents en Action</span>
+              <span class="text-brand-orange">09 / 10</span>
+            </figcaption>
+          </figure>
+
+          <figure class="group relative w-72 sm:w-80 md:w-96 aspect-[4/3] rounded-2xl overflow-hidden border border-white/15 bg-brand-anthracite shrink-0 shadow-lg">
+            <img src="ph10.jpg" alt="Hack & Hire — Moment fort 10" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null;this.src='https://placehold.co/640x480/141927/FF8210?text=HACK+%26+HIRE+·+10';" />
+            <figcaption class="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-brand-anthracite/95 via-brand-anthracite/60 to-transparent flex items-center justify-between font-mono text-xs">
+              <span class="text-white font-semibold">Hack &amp; Hire · Recrutement Direct</span>
+              <span class="text-brand-orange">10 / 10</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-4 flex items-center justify-between font-mono text-xs text-slate-400">
+        <span>// Survolez la galerie pour mettre en pause le défilement</span>
+        <span class="hidden sm:inline text-brand-orange">10 moments clés des éditions précédentes</span>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 08 — CTA FINAL : PASSEZ À L'ACTION                            -->
+    <!-- ===================================================================== -->
+    <section id="action" class="relative overflow-hidden py-24 sm:py-32 bg-dot-matrix-dark text-white">
+      <!-- Chevrons décoratifs -->
+      <svg class="pointer-events-none absolute left-[-3%] bottom-4 w-72 sm:w-96 h-auto text-brand-orange/[0.07]" viewBox="0 0 400 300" fill="none" aria-hidden="true">
+        <path d="M160 40L50 150L160 260" stroke="currentColor" stroke-width="18" />
+        <path d="M240 40L350 150L240 260" stroke="currentColor" stroke-width="18" />
+      </svg>
+
+      <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
+        <div class="mb-6">
+          <span class="badge-slant bg-brand-orange px-4 py-1.5 rounded">
+            <span class="font-mono text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-anthracite">
+              // INSCRIPTION ENTREPRISES OUVERTE
+            </span>
+          </span>
+        </div>
+
+        <h2 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl tracking-tight leading-tight">
+          Votre prochain recrutement commence par <span class="text-brand-orange">un challenge.</span>
+        </h2>
+
+        <div class="mt-6 inline-flex items-center gap-2.5 px-5 py-2.5 rounded-xl bg-white/[0.06] border border-brand-orange/40">
+          <span class="w-2.5 h-2.5 rounded-full bg-brand-orange animate-pulse"></span>
+          <p class="font-display font-bold text-lg sm:text-xl text-white">
+            Dernier délai d'inscription : <span class="text-brand-orange">le 31 décembre 2026.</span>
+          </p>
+        </div>
+
+        <div class="mt-10 flex flex-col items-center justify-center gap-4">
+          <a
+            href="https://platform.startupsquare.co/orgs/lastartupstation/apply/6b050b076d1a4c001b348f89"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-3 px-9 py-5 rounded-full bg-brand-orange hover:bg-brand-orangeBright text-brand-anthracite font-display font-extrabold text-lg shadow-cta hover:shadow-cta-hover transition-all duration-200 transform hover:-translate-y-0.5"
+          >
+            <span>Proposer mon challenge</span>
+            <span class="text-xl leading-none" aria-hidden="true">→</span>
+          </a>
+
+          <p class="text-sm text-slate-400 max-w-lg mt-2">
+            Notre équipe est disponible pour vous accompagner dans la formulation et la soumission de votre challenge.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 09 — FOOTER & PARTENAIRES / ORGANISATEURS                     -->
+  <!-- ===================================================================== -->
+  <footer class="bg-brand-anthracite text-slate-300 border-t border-white/10 pt-16 pb-24 sm:pb-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Bloc Partenaires et Organisateurs : les 4 logos officiels côte à côte dans une barre blanche épurée -->
+      <div class="pb-12 border-b border-white/10">
+        <p class="font-mono text-xs uppercase tracking-widest text-slate-400 mb-6 text-center sm:text-left">
+          // PARTENAIRES &amp; ORGANISATEURS
+        </p>
+
+        <div class="rounded-2xl bg-white px-6 py-7 sm:px-10 sm:py-8 shadow-sm">
+          <div class="flex flex-wrap items-center justify-center sm:justify-between gap-8 sm:gap-10">
+            
+            <!-- 1. Geeks Institute (logo.png intact) -->
+            <a
+              href="https://geeksinstitute.ma"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center transition-opacity hover:opacity-85"
+              title="Geeks Institute — Site officiel"
+            >
+              <img
+                src="logo.png"
+                alt="Geeks Institute"
+                class="h-12 sm:h-14 w-auto object-contain"
+              />
+            </a>
+
+            <!-- 2. Jobs Now by Club des Dirigeants (logo2.png intact) -->
+            <div class="inline-flex items-center justify-center">
+              <img
+                src="logo2.png"
+                alt="Jobs Now by Club des Dirigeants"
+                class="h-12 sm:h-14 w-auto object-contain"
+              />
+            </div>
+
+            <!-- 3. Digital Now by Club des Dirigeants (logo3.png intact) -->
+            <div class="inline-flex items-center justify-center">
+              <img
+                src="logo3.png"
+                alt="Digital Now by Club des Dirigeants"
+                class="h-12 sm:h-14 w-auto object-contain"
+              />
+            </div>
+
+            <!-- 4. Club des Dirigeants (Logo4.png intact) -->
+            <a
+              href="https://cdd.ma"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center transition-opacity hover:opacity-85"
+              title="Club des Dirigeants — Site officiel"
+            >
+              <img
+                src="Logo4.png"
+                alt="Club des Dirigeants"
+                class="h-12 sm:h-14 w-auto object-contain"
+              />
+            </a>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Bas de Footer : Navigation & Mentions -->
+      <div class="pt-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <p class="font-display font-extrabold text-white text-lg">
+            JOBS NOW <span class="text-brand-orange">|</span> <span class="text-brand-orange">HACK &amp; HIRE</span>
+          </p>
+          <p class="font-mono text-xs text-slate-400 mt-1">
+            06–08 Janvier 2027 · Foire Internationale de Casablanca (OFEC)
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-400">
+          <a href="#concept" class="hover:text-white transition-colors">Le Concept</a>
+          <a href="#pourquoi" class="hover:text-white transition-colors">Avantages</a>
+          <a href="#filieres" class="hover:text-white transition-colors">Filières</a>
+          <a href="#challenge" class="hover:text-white transition-colors">Votre Challenge</a>
+          <a href="#programme" class="hover:text-white transition-colors">Programme</a>
+          <a href="#retour-images" class="hover:text-white transition-colors">Éditions</a>
+          <a
+            href="https://platform.startupsquare.co/orgs/lastartupstation/apply/6b050b076d1a4c001b348f89"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-brand-orange hover:text-brand-orangeBright font-semibold transition-colors"
+          >
+            Proposer mon challenge →
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- CTA STICKY DISCRET SUR MOBILE                                         -->
+  <!-- ===================================================================== -->
+  <div class="sm:hidden fixed bottom-0 inset-x-0 z-40 p-3 bg-brand-anthracite/95 backdrop-blur-md border-t border-white/15">
+    <a
+      href="https://platform.startupsquare.co/orgs/lastartupstation/apply/6b050b076d1a4c001b348f89"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="flex items-center justify-center gap-2 w-full py-3.5 px-5 rounded-full bg-brand-orange text-brand-anthracite font-display font-extrabold text-sm shadow-cta"
+    >
+      <span>Proposer mon challenge</span>
+      <span aria-hidden="true">→</span>
+    </a>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- SCRIPTS D'INTERACTIVITÉ & ANIMATIONS AU SCROLL                        -->
+  <!-- ===================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 0. Compte à rebours temps réel jusqu'au 6 janvier 2027 à 09h00
+      const targetDate = new Date('2027-01-06T09:00:00').getTime();
+      const elDays = document.getElementById('cd-days');
+      const elHours = document.getElementById('cd-hours');
+      const elMinutes = document.getElementById('cd-minutes');
+      const elSeconds = document.getElementById('cd-seconds');
+
+      function updateCountdown() {
+        const now = Date.now();
+        const diff = Math.max(0, targetDate - now);
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((diff / (1000 * 60)) % 60);
+        const seconds = Math.floor((diff / 1000) % 60);
+
+        if (elDays) elDays.textContent = String(days).padStart(2, '0');
+        if (elHours) elHours.textContent = String(hours).padStart(2, '0');
+        if (elMinutes) elMinutes.textContent = String(minutes).padStart(2, '0');
+        if (elSeconds) elSeconds.textContent = String(seconds).padStart(2, '0');
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // Duplication automatique de la piste de photos pour un défilement infini fluide sans couture
+      const marqueeTrack = document.getElementById('gallery-marquee-track');
+      if (marqueeTrack) {
+        const items = Array.from(marqueeTrack.children);
+        items.forEach((item) => {
+          const clone = item.cloneNode(true);
+          clone.setAttribute('aria-hidden', 'true');
+          marqueeTrack.appendChild(clone);
+        });
+      }
+
+      // 1. Gestion du menu mobile
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('icon-open');
+      const iconClose = document.getElementById('icon-close');
+      const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+          mobileMenuBtn.setAttribute('aria-expanded', String(!isExpanded));
+          mobileMenu.classList.toggle('hidden');
+          iconOpen.classList.toggle('hidden');
+          iconClose.classList.toggle('hidden');
+        });
+
+        mobileNavLinks.forEach((link) => {
+          link.addEventListener('click', () => {
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+            mobileMenu.classList.add('hidden');
+            iconOpen.classList.remove('hidden');
+            iconClose.classList.add('hidden');
+          });
+        });
+      }
+
+      // 2. Module interactif des exemples de challenges (Section 05)
+      const challengeExamples = [
+        {
+          track: '// FILIÈRE RECOMMANDÉE : GENERATIVE AI & AI FULL STACK',
+          output: '<strong class="text-white">Format Hack &amp; Hire :</strong> Les équipes conçoivent un workflow automatisé fonctionnel (extraction, traitement et validation de données) testable en direct lors de la session finale.'
+        },
+        {
+          track: '// FILIÈRE RECOMMANDÉE : AI FULL STACK & GAME DEV (UX INTERACTIVE)',
+          output: '<strong class="text-white">Format Hack &amp; Hire :</strong> Refonte d\'un parcours utilisateur clé avec maquette fonctionnelle interactive, réduction des frictions et démonstration comparée avant/après.'
+        },
+        {
+          track: '// FILIÈRE RECOMMANDÉE : AI FULL STACK',
+          output: '<strong class="text-white">Format Hack &amp; Hire :</strong> Développement d\'un MVP web métier opérationnel (tableau de bord, portail client ou outil interne) livré et présenté en conditions réelles.'
+        },
+        {
+          track: '// FILIÈRE RECOMMANDÉE : DIGITAL MARKETING',
+          output: '<strong class="text-white">Format Hack &amp; Hire :</strong> Conception d\'une stratégie d\'acquisition complète, création des contenus pilotes, tunnel de conversion et plan de mesure de la performance.'
+        },
+        {
+          track: '// FILIÈRE RECOMMANDÉE : GENERATIVE AI',
+          output: '<strong class="text-white">Format Hack &amp; Hire :</strong> Création d\'un agent IA dédié à votre métier (support, analyse documentaire ou aide à la décision) connecté à vos cas d\'usage.'
+        }
+      ];
+
+      const exampleButtons = document.querySelectorAll('.challenge-example-btn');
+      const previewTrack = document.getElementById('preview-track');
+      const previewOutput = document.getElementById('preview-output');
+
+      exampleButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const idx = Number(btn.getAttribute('data-example'));
+          const data = challengeExamples[idx];
+          if (!data || !previewTrack || !previewOutput) return;
+
+          // Mise à jour visuelle des états sélectionnés
+          exampleButtons.forEach((b) => {
+            b.setAttribute('aria-selected', 'false');
+            b.classList.remove('border-brand-orange', 'bg-brand-orange/15', 'text-white');
+            b.classList.add('border-white/10', 'bg-white/[0.03]', 'text-slate-200');
+            const tag = b.querySelector('span:last-child');
+            if (tag) {
+              tag.classList.remove('text-brand-orange');
+              tag.classList.add('text-slate-400');
+            }
+          });
+
+          btn.setAttribute('aria-selected', 'true');
+          btn.classList.remove('border-white/10', 'bg-white/[0.03]', 'text-slate-200');
+          btn.classList.add('border-brand-orange', 'bg-brand-orange/15', 'text-white');
+          const activeTag = btn.querySelector('span:last-child');
+          if (activeTag) {
+            activeTag.classList.remove('text-slate-400');
+            activeTag.classList.add('text-brand-orange');
+          }
+
+          previewTrack.textContent = data.track;
+          previewOutput.innerHTML = data.output;
+        });
+      });
+
+      // 3. Animations discrètes au scroll via IntersectionObserver
+      const revealElements = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          (entries, obs) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+        );
+
+        revealElements.forEach((el) => observer.observe(el));
+      } else {
+        revealElements.forEach((el) => el.classList.add('is-visible'));
+      }
+    });
+  </script>
+</body>
+</html>
